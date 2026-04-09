@@ -1,10 +1,10 @@
 import { View, ScrollView, StyleSheet } from "react-native";
-import BalanceCard from "../../components/Home/BalanceCard";
-import UserCard from "../../components/Home/UserCard";
-import ActionButtons from "../../components/Home/ActionButtons";
-import Transactions from "../../components/Home/Transactions";
+import BalanceCard from "../../components/home/BalanceCard";
+import UserCard from "../../components/home/UserCard";
+import ActionButtons from "../../components/home/ActionButtons";
+import Transactions from "../../components/home/Transactions";
 import Header from "../../components/ui/Header";
-import BottomNav from "../../components/Home/BottomNav";
+import BottomNav from "../../components/home/BottomNav";
 import Colors from "../../constants/Color";
 
 export default function HomeScreen() {
